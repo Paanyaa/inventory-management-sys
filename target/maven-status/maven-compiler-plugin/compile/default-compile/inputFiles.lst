@@ -1,0 +1,14 @@
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/App.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/AdminDashboardController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/BillingHistoryController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/ClientDashboardController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/ClientDetailsController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/InventoryItemsController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/LoginController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/RegisterController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/controller/SellerListController.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/model/BillSummary.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/model/Client.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/model/Item.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/model/Seller.java
+/home/panyaa/Projects/inventory-manager/src/main/java/com/pranesh/inventory/util/DBUtil.java

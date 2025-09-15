@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.pranesh.inventory.controller.BillingHistoryController"
+      spacing="15" alignment="CENTER" style="-fx-padding: 30;">
+
+    <Label text="Billing History"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="billingTable" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="userCol" text="Client Username"/>
+            <TableColumn fx:id="itemsCol" text="Items Bought"/>
+            <TableColumn fx:id="totalCol" text="Total Price"/>
+        </columns>
+    </TableView>
+
+    <Button fx:id="backButton" text="← Back" onAction="#handleBack"
+            style="-fx-background-color: #e0e0e0; -fx-text-fill: #333; -fx-font-weight: bold;"/>
+</VBox>
+

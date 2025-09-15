@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.pranesh.inventory.controller.InventoryItemsController"
+            style="-fx-padding: 20;">
+
+    <top>
+        <Label text="Inventory Management"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    </top>
+
+    <center>
+        <TableView fx:id="inventoryTable" prefHeight="300">
+            <columns>
+                <TableColumn fx:id="itemNameCol" text="Item Name"/>
+                <TableColumn fx:id="quantityCol" text="Quantity"/>
+                <TableColumn fx:id="priceCol" text="Price"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <VBox spacing="10">
+            <HBox spacing="10">
+                <TextField fx:id="itemNameField" promptText="Item Name"/>
+                <TextField fx:id="quantityField" promptText="Quantity"/>
+                <TextField fx:id="priceField" promptText="Price"/>
+            </HBox>
+
+            <HBox spacing="10">
+                <Button text="Add Item" onAction="#handleAddItem"/>
+                <Button text="Update Item" onAction="#handleUpdateItem"/>
+                <Button text="Delete Item" onAction="#handleDeleteItem"/>
+            </HBox>
+
+            <Button fx:id="backButton" text="← Back" onAction="#handleBack"
+                    style="-fx-background-color: #e0e0e0; -fx-font-weight: bold;"/>
+        </VBox>
+    </bottom>
+</BorderPane>
+

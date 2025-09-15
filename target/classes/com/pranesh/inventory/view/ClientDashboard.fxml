@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.pranesh.inventory.controller.ClientDashboardController"
+            style="-fx-padding: 20;">
+
+    <top>
+        <Label fx:id="welcomeLabel"
+               text="Welcome"
+               style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    </top>
+
+    <center>
+        <VBox spacing="15">
+            <!-- Inventory Table -->
+            <TableView fx:id="inventoryTable" prefHeight="200">
+                <columns>
+                    <TableColumn fx:id="itemNameCol" text="Item Name"/>
+                    <TableColumn fx:id="quantityCol" text="Available"/>
+                    <TableColumn fx:id="priceCol" text="Price"/>
+                </columns>
+            </TableView>
+
+            <!-- Cart Table -->
+            <Label text="Cart" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TableView fx:id="cartTable" prefHeight="150">
+                <columns>
+                    <TableColumn fx:id="cartItemCol" text="Item"/>
+                    <TableColumn fx:id="cartQtyCol" text="Qty"/>
+                    <TableColumn fx:id="cartTotalCol" text="Total"/>
+                </columns>
+            </TableView>
+
+            <Label fx:id="totalLabel" text="Total: ₹0.00"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        </VBox>
+    </center>
+
+    <bottom>
+        <VBox spacing="10">
+            <HBox spacing="10">
+                <ComboBox fx:id="itemDropdown" promptText="Select item"
+                          visibleRowCount="10" prefWidth="200"/>
+                <TextField fx:id="quantityField" promptText="Quantity"/>
+                <Button text="Add to Cart" onAction="#handleAddToCart"/>
+            </HBox>
+
+            <Button text="Confirm Purchase" onAction="#handleConfirmPurchase"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+
+            <Button fx:id="backButton" text="← Back" onAction="#handleBack"
+                    style="-fx-background-color: #e0e0e0; -fx-font-weight: bold;"/>
+        </VBox>
+    </bottom>
+</BorderPane>
+

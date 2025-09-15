@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.pranesh.inventory.controller.ClientDetailsController"
+      spacing="15" alignment="CENTER" style="-fx-padding: 30;">
+
+    <Label text="User Details"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="clientTable" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="usernameCol" text="Username"/>
+            <TableColumn fx:id="gmailCol" text="Gmail"/>
+            <TableColumn fx:id="phone_noCol" text="Phone"/>
+            <TableColumn fx:id="addressCol" text="Address"/>
+        </columns>
+    </TableView>
+
+    <Button fx:id="backButton" text="← Back" onAction="#handleBack"
+            style="-fx-background-color: #e0e0e0; -fx-font-weight: bold;"/>
+</VBox>
+

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+
+<GridPane fx:controller="com.pranesh.inventory.controller.LoginController"
+          xmlns:fx="http://javafx.com/fxml"
+          alignment="CENTER" hgap="10" vgap="10">
+
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <!-- VBox with translucent border and top-centered title -->
+    <VBox spacing="15" GridPane.rowIndex="0" GridPane.columnIndex="0" GridPane.columnSpan="2"
+          alignment="CENTER"
+          style="-fx-border-color: rgba(68, 68, 68, 0.5); -fx-border-width: 2; -fx-border-radius: 6; -fx-padding: 20;">
+
+        <!-- Top-center title -->
+        <Label text="Login Page"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #333;"
+               alignment="CENTER"/>
+
+        <!-- Inner form layout -->
+        <GridPane hgap="10" vgap="10">
+            <Label text="User ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="userField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Password:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <PasswordField fx:id="passField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <HBox spacing="70" alignment="CENTER_LEFT" GridPane.rowIndex="2" GridPane.columnIndex="1">
+                <Button text="Login" onAction="#handleLogin"/>
+                <Button text="Exit" onAction="#handleExit"/>
+            </HBox>
+
+            <Button text="Create New User" onAction="#handleCreateUser" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            <Label fx:id="statusLabel" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        </GridPane>
+    </VBox>
+</GridPane>
+

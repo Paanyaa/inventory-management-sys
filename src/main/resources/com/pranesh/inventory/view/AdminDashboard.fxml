@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.pranesh.inventory.controller.AdminDashboardController"
+      alignment="CENTER" spacing="20"
+      style="-fx-padding: 40; -fx-background-color: #f9f9f9;">
+
+    <!-- Title -->
+    <Label text="Admin Dashboard"
+           style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #333;"/>
+
+    <!-- Navigation Buttons -->
+    <Button text="Client Details" onAction="#openClientDetails"
+            style="-fx-pref-width: 200; -fx-font-size: 14px;"/>
+    <Button text="Inventory Items" onAction="#openInventoryItems"
+            style="-fx-pref-width: 200; -fx-font-size: 14px;"/>
+    <Button text="Seller List" onAction="#openSellerList"
+            style="-fx-pref-width: 200; -fx-font-size: 14px;"/>
+    <Button text="Billing History" onAction="#openBillingHistory"
+            style="-fx-pref-width: 200; -fx-font-size: 14px;"/>
+
+    <!-- Spacer -->
+    <Region fx:id="spacer" VBox.vgrow="ALWAYS"/>
+
+    <!-- Back Button -->
+    <Button fx:id="backButton" text="← Back" onAction="#handleBack"
+            style="-fx-background-color: #e0e0e0; -fx-text-fill: #333; -fx-font-weight: bold; -fx-pref-width: 100;"/>
+</VBox>
+
